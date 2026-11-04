@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MindFarm | Conscientiousness Assessment</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <main class="home-container">
+        <div class="home-card">
+
+            <div class="farm-icon">🌱</div>
+
+            <h1>MindFarm</h1>
+
+            <h2>A Game-Based Personality Assessment</h2>
+
+            <p class="description">
+                Welcome to MindFarm, an interactive assessment
+                designed to explore conscientiousness through
+                traditional questionnaires and gameplay.
+            </p>
+
+            <p class="description">
+                You will complete a short questionnaire and
+                participate in a farming simulation where your
+                decisions contribute to an experimental
+                personality assessment.
+            </p>
+
+            <a href="{{ url_for('demographics') }}"
+               class="start-button">
+                Start Assessment
+            </a>
+
+            <p class="footer-text">
+                MindFarm | Capstone Research Project
+            </p>
+
+        </div>
+    </main>
+
+</body>
+</html>

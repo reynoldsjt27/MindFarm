@@ -1,0 +1,89 @@
+
+/* MindFarm Homepage */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f0e3;
+    color: #253b2b;
+}
+
+.home-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.home-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 45px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.farm-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 48px;
+    color: #376b43;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 28px;
+}
+
+.description {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #526256;
+    margin-bottom: 20px;
+}
+
+.start-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 35px;
+    background: #4c8558;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.start-button:hover {
+    background: #356440;
+}
+
+.footer-text {
+    margin-top: 35px;
+    color: #88958b;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .home-card {
+        padding: 35px 22px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+}

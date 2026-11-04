@@ -1,3 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
 # Godot 4.2+ specific ignores
 ~*.dll
 
