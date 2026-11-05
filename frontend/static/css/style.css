@@ -1,5 +1,5 @@
 
-/* MindFarm Homepage */
+/* General */
 
 * {
     margin: 0;
@@ -9,81 +9,142 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #e8f0e3;
-    color: #253b2b;
-}
-
-.home-container {
+    background: #ffffff;
+    color: #23382c;
     min-height: 100vh;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+}
+
+/* Header */
+
+header {
+    background: #24563b;
+    color: white;
+    padding: 20px;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-    padding: 24px;
 }
 
-.home-card {
-    background: #ffffff;
+header h1 {
+    font-size: 24px;
+}
+
+header span {
+    font-size: 14px;
+}
+
+/* Main */
+
+main {
+    flex: 1;
+    max-width: 1000px;
     width: 100%;
-    max-width: 650px;
-    padding: 55px 45px;
-    border-radius: 16px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.intro {
     text-align: center;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    margin-bottom: 45px;
 }
 
-.farm-icon {
-    font-size: 55px;
-    margin-bottom: 15px;
+.intro h2 {
+    font-size: 40px;
+    margin-bottom: 12px;
 }
 
-h1 {
-    font-size: 48px;
-    color: #376b43;
-    margin-bottom: 10px;
-}
-
-h2 {
-    font-size: 21px;
+.intro h3 {
+    font-size: 20px;
     font-weight: normal;
-    margin-bottom: 28px;
+    margin-bottom: 25px;
 }
 
-.description {
-    font-size: 16px;
+.intro p {
+    color: #56675c;
     line-height: 1.7;
-    color: #526256;
-    margin-bottom: 20px;
+}
+
+/* Features */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    border: 1px solid #e1e6e1;
+    border-radius: 6px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.feature h4 {
+    color: #234a34;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    color: #657268;
+    font-size: 15px;
+}
+
+/* Start Button */
+
+.start {
+    text-align: center;
+    margin-top: 45px;
 }
 
 .start-button {
     display: inline-block;
-    margin-top: 15px;
-    padding: 15px 35px;
-    background: #4c8558;
+    background: #326b40;
     color: white;
+    padding: 15px 35px;
+    border-radius: 6px;
     text-decoration: none;
-    border-radius: 8px;
-    font-size: 17px;
     font-weight: bold;
-    transition: background 0.2s;
 }
 
 .start-button:hover {
-    background: #356440;
+    background: #245430;
 }
 
-.footer-text {
-    margin-top: 35px;
-    color: #88958b;
+.start-button:focus-visible {
+    outline: 3px solid #8cbb93;
+    outline-offset: 3px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #e1e6e1;
+    color: #78877d;
     font-size: 13px;
 }
 
-@media (max-width: 600px) {
-    .home-card {
-        padding: 35px 22px;
+/* Mobile */
+
+@media (max-width: 650px) {
+    .features {
+        grid-template-columns: 1fr;
     }
 
-    h1 {
-        font-size: 38px;
+    main {
+        padding: 40px 20px;
+    }
+
+    .intro h2 {
+        font-size: 32px;
     }
 }

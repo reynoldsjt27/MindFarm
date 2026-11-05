@@ -3,49 +3,59 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>MindFarm | Conscientiousness Assessment</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindFarm | Home</title>
     <link rel="stylesheet"
           href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
 
-    <main class="home-container">
-        <div class="home-card">
+    <header>
+        <div class="header-content">
+            <span>Virginia Military Institute</span>
+            <span>Computer and Information Science</span>
+        </div>
+    </header>
 
-            <div class="farm-icon">🌱</div>
-
-            <h1>MindFarm</h1>
-
-            <h2>A Game-Based Personality Assessment</h2>
-
-            <p class="description">
-                Welcome to MindFarm, an interactive assessment
-                designed to explore conscientiousness through
-                traditional questionnaires and gameplay.
+    <main>
+        <section class="intro">
+            <h2>MindFarm</h2>
+            <h3>A Gamified Personality Assessment</h3>
+            <p>
+                Explore the Big Five dimension of conscientiousness
+                through traditional Likert questionnaires integrated
+                with gamified assessment scenarios.
             </p>
+        </section>
 
-            <p class="description">
-                You will complete a short questionnaire and
-                participate in a farming simulation where your
-                decisions contribute to an experimental
-                personality assessment.
-            </p>
+        <section class="features">
+            <div class="feature">
+                <h4>Questionnaire</h4>
+                <p>Complete a BFI-20 questionnaire.</p>
+            </div>
 
+            <div class="feature">
+                <h4>Gameplay</h4>
+                <p>Play the gamified assessment.</p>
+            </div>
+
+            <div class="feature">
+                <h4>Results</h4>
+                <p>Analyze conscientiousnes scores.</p>
+            </div>
+        </section>
+
+        <div class="start">
             <a href="{{ url_for('demographics') }}"
                class="start-button">
                 Start Assessment
             </a>
-
-            <p class="footer-text">
-                MindFarm | Capstone Research Project
-            </p>
-
         </div>
     </main>
+
+    <footer>
+        MindFarm by PsychBusters
+    </footer>
 
 </body>
 </html>
