@@ -1,0 +1,28 @@
+How to Document AI Use
+
+Documentation is required and is graded as part of professionalism and academic integrity. Work at three layers:
+
+A running AI-use log in your repository an AI-USE.md file, or a dedicated section of your sprint log. For each substantial use, record: date, who used it, which tool, what for, and what you did with the output (used as-is, edited, rewrote, or rejected).
+At the point of use. For AI-assisted code, note it in the commit or PR (e.g., "scaffold generated with , reviewed and modified").
+For a written deliverable, include a short AI-use statement at the end naming where and how AI was used.
+On request at a gate. Be ready to explain any AI-assisted component during live demos and Q&A. "The AI wrote it" is not an acceptable answer to "how does this work?"
+
+Honest, specific disclosure is always safer than silence. Over-disclosing costs you nothing; concealing AI use is an academic violation.
+
+
+
+DATE  |  WHO USED IT  |  WHICH TOOL  |  WHAT FOR  |  PROMPT USED  |  USAGE OF OUTPUT
+
+
+
+USED AS-IS
+1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to create inventory system  |  "insert exact prompt used"  |  copied generated code into Godot 4 to create inventory system
+
+EDITED
+1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to help create inventory system  |  "insert exact prompt used"  |  used generated code to create inventory framework and modified for specific requirements
+
+REWROTE
+1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to help create inventory system  |  "insert exact prompt used"  |  used generated code to learn how to make inventory system but then rewrote
+
+REJECTED
+1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to help create inventory system  |  "insert exact prompt used"  |  used generated code to create an inventory system that was not used
