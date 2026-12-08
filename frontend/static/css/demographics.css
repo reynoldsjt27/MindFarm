@@ -1,0 +1,45 @@
+/*Help received: Revised AI generated code for demographic survey webpage : created basic webpage layout which was then edited to fit preferences*/
+
+/* Demographic Survey */
+
+.demographic-questions {
+    max-width: 700px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+.question {
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.question legend {
+    font-size: 20px;
+    font-weight: bold;
+    color: #23513b;
+    padding: 0 10px;
+}
+
+.question label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.question input[type="radio"] {
+    accent-color: #306640;
+    width: 18px;
+    height: 18px;
+}
+
+button.start-button {
+    border: none;
+    font-family: inherit;
+    font-size: 18px;
+    cursor: pointer;
+}

@@ -1,61 +1,63 @@
+<!--Help received: Revised AI generated code for home webpage : created basic webpage layout which was then edited to fit preferences-->
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MindFarm | Home</title>
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MindFarm | Home</title>
+        <link rel="stylesheet"
+            href="{{ url_for('static', filename='css/index.css') }}">
+    </head>
 
-    <header>
-        <div class="header-content">
-            <span>Virginia Military Institute</span>
-            <span>Computer and Information Science</span>
-        </div>
-    </header>
+    <body>
 
-    <main>
-        <section class="intro">
-            <h2>MindFarm</h2>
-            <h3>A Gamified Personality Assessment</h3>
-            <p>
-                Explore the Big Five dimension of conscientiousness
-                through traditional Likert questionnaires integrated
-                with gamified assessment scenarios.
-            </p>
-        </section>
-
-        <section class="features">
-            <div class="feature">
-                <h4>Questionnaire</h4>
-                <p>Complete a BFI-20 questionnaire.</p>
+        <header>
+            <div class="header-content">
+                <h1>PsychBusters</h1>
+                <span>About Us</span>
             </div>
+        </header>
 
-            <div class="feature">
-                <h4>Gameplay</h4>
-                <p>Play the gamified assessment.</p>
+        <main>
+            <section class="intro">
+                <h2>MindFarm</h2>
+                <h3>A Gamified Conscientiousness Assessment</h3>
+                <p>
+                    Explore the Big Five dimension of conscientiousness
+                    through traditional Likert questionnaires integrated
+                    with gamified assessment scenarios.
+                </p>
+            </section>
+
+            <section class="features">
+                <div class="feature">
+                    <h4>Questionnaire</h4>
+                    <p>Complete a BFI-20 questionnaire.</p>
+                </div>
+
+                <div class="feature">
+                    <h4>Gameplay</h4>
+                    <p>Play the gamified assessment.</p>
+                </div>
+
+                <div class="feature">
+                    <h4>Results</h4>
+                    <p>Analyze conscientiousnes scores.</p>
+                </div>
+            </section>
+
+            <div class="start">
+                <a href="{{ url_for('demographics') }}"
+                class="start-button">
+                    Start Assessment
+                </a>
             </div>
+        </main>
 
-            <div class="feature">
-                <h4>Results</h4>
-                <p>Analyze conscientiousnes scores.</p>
-            </div>
-        </section>
+        <footer>
+            MindFarm by PsychBusters
+        </footer>
 
-        <div class="start">
-            <a href="{{ url_for('demographics') }}"
-               class="start-button">
-                Start Assessment
-            </a>
-        </div>
-    </main>
-
-    <footer>
-        MindFarm by PsychBusters
-    </footer>
-
-</body>
+    </body>
 </html>

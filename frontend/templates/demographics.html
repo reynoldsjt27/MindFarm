@@ -1,0 +1,94 @@
+<!--Help received: Revised AI generated code for demographic survey webpage : created basic webpage layout which was then edited to fit preferences-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MindFarm | Demographic Survey</title>
+        <link rel="stylesheet"
+            href="{{ url_for('static', filename='css/index.css') }}">
+        <link rel="stylesheet"
+            href="{{ url_for('static', filename='css/demographics.css') }}">
+    </head>
+
+    <body>
+
+        <header>
+            <div class="header-content">
+                <h1>PsychBusters</h1>
+                <span>About Us</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="intro">
+                <h2>MindFarm</h2>
+                <h3>Demographic Survey</h3>
+                <p>
+                    Please answer the following questions before
+                    beginning your assessment.
+                </p>
+            </section>
+
+            <form action="{{ url_for('demographics') }}" method="POST">
+
+                <section class="demographic-questions">
+
+                    <fieldset class="question">
+                        <legend>1. What is your age?</legend>
+
+                        <label>
+                            <input type="radio" name="age" value="1" required>
+                            Under 18
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="2">
+                            18 to 24
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="3">
+                            25 to 34
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="4">
+                            35 to 44
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="5">
+                            45 to 54
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="6">
+                            55 to 64
+                        </label>
+
+                        <label>
+                            <input type="radio" name="age" value="7">
+                            Over 65
+                        </label>
+
+                    </fieldset>
+
+                </section>
+
+                <div class="start">
+                    <button type="submit" class="start-button">
+                        Continue
+                    </button>
+                </div>
+
+            </form>
+        </main>
+
+        <footer>
+            MindFarm by PsychBusters
+        </footer>
+
+    </body>
+</html>
