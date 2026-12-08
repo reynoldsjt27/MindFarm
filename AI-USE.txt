@@ -11,18 +11,15 @@ Honest, specific disclosure is always safer than silence. Over-disclosing costs 
 
 
 
-DATE  |  WHO USED IT  |  WHICH TOOL  |  WHAT FOR  |  PROMPT USED  |  USAGE OF OUTPUT
+DATE  |  WHO USED IT  |  WHICH TOOL  |  WHAT FOR  |  PROMPT USED
 
 
 
 USED AS-IS
-1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to create inventory system  |  "insert exact prompt used"  |  copied generated code into Godot 4 to create inventory system
 
 EDITED
-1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to help create inventory system  |  "insert exact prompt used"  |  used generated code to create inventory framework and modified for specific requirements
+1. 12/7/2026  |  Joseph Reynolds  |  ChatGPT  |  to create HTML/CSS code framework to be edited for homepage  |  "create a basic HTML/CSS webpage framework to be edited"
 
 REWROTE
-1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to help create inventory system  |  "insert exact prompt used"  |  used generated code to learn how to make inventory system but then rewrote
 
 REJECTED
-1. Ex: 11/17/2026  |  Joseph Reynolds  |  ChatGPT  |  to help create inventory system  |  "insert exact prompt used"  |  used generated code to create an inventory system that was not used
