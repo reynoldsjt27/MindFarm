@@ -18,7 +18,9 @@ DATE  |  WHO USED IT  |  WHICH TOOL  |  WHAT FOR  |  PROMPT USED
 USED AS-IS
 
 EDITED
-1. 12/7/2026  |  Joseph Reynolds  |  ChatGPT  |  to create HTML/CSS code framework to be edited for homepage  |  "create a basic HTML/CSS webpage framework to be edited"
+1. 11/9/2026 - 12/1/2026  |  Joseph Reynolds  |  ChatGPT  |  Godot tutorial on setting up the project, explaining GDScript syntax and functionality, and providing guidance on implementing basic game mechanics (i.e. walking around and collisions), creating objects, and web export configuration   |  On-going chat where: prompt was typically a question for a certain problem or for clarity/specificity, sending bugs to be assessed, explain any generated code and how it works
+2. 12/7/2026  |  Joseph Reynolds  |  ChatGPT  |  to create HTML/CSS code framework to be edited for homepage  |  "create a basic HTML/CSS webpage framework to be edited"
+3. 12/10/2026  |  Joseph Reynolds  |  ChatGPT  |  Flask tutorial to configure web server, establish page routing, handle form submissions, ad integrate the exported Godot game into the website  |  On-going chat where: prompt was typically a question for a certain problem or for clarity/specificity, sending bugs to be assessed, explain any generated code and how it works
 
 REWROTE
 
