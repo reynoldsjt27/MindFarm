@@ -1,4 +1,4 @@
-/*Help received: Revised AI generated code for home webpage : created basic webpage layout which was then edited to fit preferences*/
+/*Help received: Asked AI to create basic barebones webpage using HTML/CSS to be manually edited to preference*/
 
 /* General */
 
@@ -29,16 +29,61 @@ header {
     max-width: 1100px;
     margin: auto;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
 }
 
 header h1 {
-    font-size: 24px;
+    font-size: 40px;
 }
 
-header span {
+/* Navigation */
+.site-nav {
+    background: #326b40;
+    color: white;
+    padding: 12px 20px;
+}
+
+.nav-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.team-name, .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.team-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.team-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.nav-links {
+    gap: 25px;
+    margin-left: auto;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
     font-size: 16px;
+}
+
+.nav-links a:hover, .nav-links a:focus-visible {
+    text-decoration: underline;
 }
 
 /* Main */
@@ -132,20 +177,4 @@ footer {
     border-top: 1px solid #e1e6e1;
     color: #78877d;
     font-size: 13px;
-}
-
-/* Mobile */
-
-@media (max-width: 650px) {
-    .features {
-        grid-template-columns: 1fr;
-    }
-
-    main {
-        padding: 40px 20px;
-    }
-
-    .intro h2 {
-        font-size: 32px;
-    }
 }

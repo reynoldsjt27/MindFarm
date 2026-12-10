@@ -1,94 +1,100 @@
-<!--Help received: Revised AI generated code for demographic survey webpage : created basic webpage layout which was then edited to fit preferences-->
+<!--Help received: Asked AI to create basic barebones webpage (with multiple choice question card) using HTML/CSS to be manually edited to preference-->
 
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MindFarm | Demographic Survey</title>
-        <link rel="stylesheet"
-            href="{{ url_for('static', filename='css/index.css') }}">
-        <link rel="stylesheet"
-            href="{{ url_for('static', filename='css/demographics.css') }}">
-    </head>
+<head>
+    <title>MindFarm | Demographic Survey</title>
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/index.css') }}">
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/demographics.css') }}">
+</head>
 
-    <body>
+<body>
 
-        <header>
-            <div class="header-content">
-                <h1>PsychBusters</h1>
-                <span>About Us</span>
+    <header>
+        <div class="header-content">
+            <h1>MindFarm</h1>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-content">
+            <div class="team-name">
+                <img class="team-icon" src="{{ url_for('static', filename='images/psychbusters.png') }}" alt="">
+                <span>PsychBusters</span>
             </div>
-        </header>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="{{ url_for('about') }}">About Us</a>
+            </div>
+        </div>
+    </nav>
 
-        <main>
-            <section class="intro">
-                <h2>MindFarm</h2>
-                <h3>Demographic Survey</h3>
-                <p>
-                    Please answer the following questions before
-                    beginning your assessment.
-                </p>
+    <main>
+        <section class="intro">
+            <h3>Demographic Survey</h3>
+            <p>
+                Please answer the following questions before
+                beginning your assessment.
+            </p>
+        </section>
+
+        <form action="{{ url_for('demographics') }}" method="POST">
+
+            <section class="demographic-questions">
+
+                <fieldset class="question">
+                    <legend>1. What is your age?</legend>
+
+                    <label>
+                        <input type="radio" name="age" value="1" required>
+                        Under 18
+                    </label>
+
+                    <label>
+                        <input type="radio" name="age" value="2">
+                        18 to 24
+                    </label>
+
+                    <label>
+                        <input type="radio" name="age" value="3">
+                        25 to 34
+                    </label>
+
+                    <label>
+                        <input type="radio" name="age" value="4">
+                        35 to 44
+                    </label>
+
+                    <label>
+                        <input type="radio" name="age" value="5">
+                        45 to 54
+                    </label>
+
+                    <label>
+                        <input type="radio" name="age" value="6">
+                        55 to 64
+                    </label>
+
+                    <label>
+                        <input type="radio" name="age" value="7">
+                        Over 64
+                    </label>
+
+                </fieldset>
+
             </section>
 
-            <form action="{{ url_for('demographics') }}" method="POST">
+            <div class="start">
+                <button type="submit" class="start-button">
+                    Save and Continue
+                </button>
+            </div>
 
-                <section class="demographic-questions">
+        </form>
+    </main>
 
-                    <fieldset class="question">
-                        <legend>1. What is your age?</legend>
+    <footer>
+        &copy MindFarm by PsychBusters 2026
+    </footer>
 
-                        <label>
-                            <input type="radio" name="age" value="1" required>
-                            Under 18
-                        </label>
-
-                        <label>
-                            <input type="radio" name="age" value="2">
-                            18 to 24
-                        </label>
-
-                        <label>
-                            <input type="radio" name="age" value="3">
-                            25 to 34
-                        </label>
-
-                        <label>
-                            <input type="radio" name="age" value="4">
-                            35 to 44
-                        </label>
-
-                        <label>
-                            <input type="radio" name="age" value="5">
-                            45 to 54
-                        </label>
-
-                        <label>
-                            <input type="radio" name="age" value="6">
-                            55 to 64
-                        </label>
-
-                        <label>
-                            <input type="radio" name="age" value="7">
-                            Over 65
-                        </label>
-
-                    </fieldset>
-
-                </section>
-
-                <div class="start">
-                    <button type="submit" class="start-button">
-                        Continue
-                    </button>
-                </div>
-
-            </form>
-        </main>
-
-        <footer>
-            MindFarm by PsychBusters
-        </footer>
-
-    </body>
-</html>
+</body>

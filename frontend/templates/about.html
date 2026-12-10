@@ -1,0 +1,55 @@
+<!--Help received: Asked AI to create basic barebones webpage using HTML/CSS to be manually edited to preference-->
+<head>
+    <title>MindFarm | About Us</title>
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>MindFarm</h1>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-content">
+            <div class="team-name">
+                <img class="team-icon" src="{{ url_for('static', filename='images/psychbusters.png') }}" alt="">
+                <span>PsychBusters</span>
+            </div>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="{{ url_for('about') }}">About Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="intro">
+            <h3>About PsychBusters</h3>
+
+            <p>
+                We are a team of undergraduate students studying
+                Computer and Information Science at the Virginia Military
+                Institute.
+            </p>
+
+            &nbsp;
+            <h3>About MindFarm</h3>
+
+            <p>
+                We are developing MindFarm as our capstone project.  It is a
+                gamified personality assessment in which we combine elements
+                of a top-down farming simulator with scenarios designed to 
+                measure traits correlated with conscientiousness.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        &copy MindFarm by PsychBusters 2026
+    </footer>
+
+</body>

@@ -1,63 +1,70 @@
-<!--Help received: Revised AI generated code for home webpage : created basic webpage layout which was then edited to fit preferences-->
+<!--Help received: Asked AI to create basic barebones webpage (with three descriptive cards and a start button) using HTML/CSS to be manually edited to preference-->
 
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MindFarm | Home</title>
-        <link rel="stylesheet"
-            href="{{ url_for('static', filename='css/index.css') }}">
-    </head>
+<head>
+    <title>MindFarm | Home</title>
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/index.css') }}">
+</head>
 
-    <body>
+<body>
 
-        <header>
-            <div class="header-content">
-                <h1>PsychBusters</h1>
-                <span>About Us</span>
+    <header>
+        <div class="header-content">
+            <h1>MindFarm</h1>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-content">
+            <div class="team-name">
+                <img class="team-icon" src="{{ url_for('static', filename='images/psychbusters.png') }}" alt="">
+                <span>PsychBusters</span>
             </div>
-        </header>
-
-        <main>
-            <section class="intro">
-                <h2>MindFarm</h2>
-                <h3>A Gamified Conscientiousness Assessment</h3>
-                <p>
-                    Explore the Big Five dimension of conscientiousness
-                    through traditional Likert questionnaires integrated
-                    with gamified assessment scenarios.
-                </p>
-            </section>
-
-            <section class="features">
-                <div class="feature">
-                    <h4>Questionnaire</h4>
-                    <p>Complete a BFI-20 questionnaire.</p>
-                </div>
-
-                <div class="feature">
-                    <h4>Gameplay</h4>
-                    <p>Play the gamified assessment.</p>
-                </div>
-
-                <div class="feature">
-                    <h4>Results</h4>
-                    <p>Analyze conscientiousnes scores.</p>
-                </div>
-            </section>
-
-            <div class="start">
-                <a href="{{ url_for('demographics') }}"
-                class="start-button">
-                    Start Assessment
-                </a>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="{{ url_for('about') }}">About Us</a>
             </div>
-        </main>
+        </div>
+    </nav>
 
-        <footer>
-            MindFarm by PsychBusters
-        </footer>
+    <main>
+        <section class="intro">
+            <h2>MindFarm</h2>
+            <h3>A Gamified Conscientiousness Assessment</h3>
+            <p>
+                Explore the Big Five dimension of conscientiousness
+                through traditional Likert questionnaires integrated
+                with gamified assessment scenarios.
+            </p>
+        </section>
 
-    </body>
-</html>
+        <section class="features">
+            <div class="feature">
+                <h4>Questionnaire</h4>
+                <p>Indicate agreeance with conscientious statements.</p>
+            </div>
+
+            <div class="feature">
+                <h4>Gameplay</h4>
+                <p>Play the gamified assessment with conscientious scenarios.</p>
+            </div>
+
+            <div class="feature">
+                <h4>Results</h4>
+                <p>Analyze your MindFarm conscientiousness score.</p>
+            </div>
+        </section>
+
+        <div class="start">
+            <a href="{{ url_for('demographics') }}"
+            class="start-button">
+                Start Assessment
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        &copy MindFarm by PsychBusters 2026
+    </footer>
+
+</body>
