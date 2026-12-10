@@ -1,8 +1,14 @@
 //HELP RECEIVED//
 
 People:
+  Mr. Wollner:  1. Feedback on Flask implementation and Rest-API importance
 
 References:
+  Google Searches
+
+  Stackoverflow
+
+  Reddit
 
 Documentation:
   Godot:  https://docs.godotengine.org/en/stable/about/introduction.html
