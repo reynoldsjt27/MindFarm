@@ -19,8 +19,8 @@ Documentation:
           https://flask.palletsprojects.com/en/stable/extensions/
 
 Tutorials:
-https://www.youtube.com/playlist?list=PLjcN1EyupaQkpgVN3CEeaetxxCrxo4F7v for Godot Engine top-down tutorial in setting up basic physics, movement, and collisions
-https://www.youtube.com/watch?v=AgVqsmz-ZW4 for basic Flask and Jinja understanding in rendering HTML templates
+  YouTube:  https://www.youtube.com/playlist?list=PLjcN1EyupaQkpgVN3CEeaetxxCrxo4F7v for Godot Engine top-down tutorial in setting up basic physics, movement, and collisions
+            https://www.youtube.com/watch?v=AgVqsmz-ZW4 for basic Flask and Jinja understanding in rendering HTML templates
 
 Refer to AI-USE.txt for AI help received.
 
