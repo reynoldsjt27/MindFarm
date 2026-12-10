@@ -1,7 +1,8 @@
 //HELP RECEIVED//
 
 People:
-  Mr. Wollner:  1. Feedback on Flask implementation and Rest-API importance
+  Mr. Wollner:  1. Suggestions on assessment scenarios and potential trait measurements/metrics
+                2. Feedback on Flask implementation and Rest-API importance
 
 References:
   Google Searches
