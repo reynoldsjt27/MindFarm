@@ -1,0 +1,29 @@
+//HELP RECEIVED//
+
+People:
+  Mr. Wollner:  1. Suggestions on assessment scenarios and potential trait measurements/metrics
+                2. Feedback on Flask implementation and Rest-API importance
+
+References:
+  Google Searches
+
+  Stackoverflow
+
+  Reddit
+
+Documentation:
+  Godot:  https://docs.godotengine.org/en/stable/about/introduction.html
+          https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html
+
+  FLASK:  https://flask.palletsprojects.com/en/stable/
+          https://flask.palletsprojects.com/en/stable/quickstart/
+          https://flask.palletsprojects.com/en/stable/extensions/
+
+Tutorials:
+  YouTube:  https://www.youtube.com/playlist?list=PLjcN1EyupaQkpgVN3CEeaetxxCrxo4F7v for Godot Engine top-down tutorial in setting up basic physics, movement, and collisions
+            https://www.youtube.com/watch?v=AgVqsmz-ZW4 for basic Flask and Jinja understanding in rendering HTML templates
+
+Refer to AI-USE.txt for AI help received.
+
+SIGNED 12/10/2026
+Joseph T. Reynolds
